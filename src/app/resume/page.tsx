@@ -272,13 +272,13 @@ export default function ResumePage() {
                   <h3 className="text-sm font-black text-white">
                     AI Engineering Intern &mdash; Arcell AI
                   </h3>
-                  <span className="text-[10px] font-mono text-cyan-400 whitespace-nowrap">Oct 2026 &ndash; Present</span>
+                  <span className="text-[10px] font-mono text-cyan-400 whitespace-nowrap">Sep 2026 &ndash; Dec 2026</span>
                 </div>
                 <p className="text-[11px] font-mono text-gray-400 mb-2">San Francisco, CA &middot; Internship</p>
                 <ul className="list-disc list-inside space-y-1 text-xs text-gray-300">
-                  <li>Engineered an adversarial evaluation harness and synthetic scenario generator for space threat intelligence (space-threat-eval), establishing an &apos;AI proposes, code verifies&apos; verification architecture.</li>
-                  <li>Constructed physics-grounded orbital maneuver detection benchmarks with hidden ground-truth manifests, targeting 0.0% false-high-confidence classifications.</li>
-                  <li>Pinned platform-core submodule architecture, migrated plugin manifest to v0.3.2 schema (30/30 tests passing), and implemented 40-seed astrodynamics stress probes exposing late-burn failure modes.</li>
+                  <li>Engineered an SGP4 orbital maneuver-recovery pipeline and RIC Mahalanobis association scorer (space-threat-eval), achieving 100% accuracy and 0.0% false-high-confidence error across 360 held-out scenarios (ECE = 0.0895) with evidence-backed blackout intervals and cryptographic audit bundles.</li>
+                  <li>Built a policy-gated LLM Request Agent and registered scientific assessor on Arcell Platform Core (v0.3.2 &rarr; v0.5.2) enforcing an &apos;AI proposes, code verifies&apos; boundary: strict schema validation, bounded 1-repair loops, pre-call human-only review gates, and zero-model-call historical replay.</li>
+                  <li>Scaled automated verification from 30 to 237 passing tests (0 skips) across dual-mode GitHub Actions CI with sealed SHA-256 outcome receipts, evaluator-only truth separation, and provenance-verified cross-team evidence handoffs.</li>
                 </ul>
               </div>
 

@@ -333,14 +333,14 @@ export const portfolioData = {
       role: "AI Engineering Intern",
       company: "Arcell AI",
       location: "San Francisco, CA",
-      period: "Oct 2026 – Present",
+      period: "Sep 2026 – Dec 2026",
       type: "Internship",
       bullets: [
-        "Engineered an adversarial evaluation harness and synthetic scenario generator for space threat intelligence (space-threat-eval), establishing an 'AI proposes, code verifies' verification architecture.",
-        "Constructed physics-grounded orbital maneuver detection benchmarks with hidden ground-truth manifests, targeting 0.0% false-high-confidence classifications.",
-        "Pinned platform-core submodule architecture, migrated plugin manifest to v0.3.2 schema (30/30 tests passing), and implemented 40-seed astrodynamics stress probes exposing late-burn failure modes."
+        "Engineered an SGP4 orbital maneuver-recovery pipeline and RIC Mahalanobis association scorer (space-threat-eval), achieving 100% accuracy and 0.0% false-high-confidence error across 360 held-out scenarios (ECE = 0.0895) with evidence-backed blackout intervals and cryptographic audit bundles.",
+        "Built a policy-gated LLM Request Agent and registered scientific assessor on Arcell Platform Core (v0.3.2 → v0.5.2) enforcing an 'AI proposes, code verifies' boundary: strict schema validation, bounded 1-repair loops, pre-call human-only review gates, and zero-model-call historical replay.",
+        "Scaled automated verification from 30 to 237 passing tests (0 skips) across dual-mode GitHub Actions CI with sealed SHA-256 outcome receipts, evaluator-only truth separation, and provenance-verified cross-team evidence handoffs."
       ],
-      tools: ["Python", "Adversarial Evaluation", "Synthetic Scenario Generation", "Astrodynamics", "LLM Verification", "Pytest", "Git Submodules"]
+      tools: ["Python", "SGP4 Astrodynamics", "LLM Request Agent", "Deterministic Replay", "Adversarial Evaluation", "Pytest", "GitHub Actions CI", "Git Submodules"]
     },
     {
       role: "Data Science Volunteer",

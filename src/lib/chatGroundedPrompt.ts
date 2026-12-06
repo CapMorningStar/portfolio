@@ -144,10 +144,10 @@ ${honorsSummary}
    - **Official Specialization**: [Verify Credential](https://www.coursera.org/account/accomplishments/specialization/APSG10B8RIFD).
    - **Core Focus**: Supervised learning (regression, neural networks), unsupervised learning (clustering, anomaly detection, recommender systems), and reinforcement learning.
 
-10. **Arcell AI — AI Engineering Internship (San Francisco, CA | Oct 2026 – Present)**:
-    - **Role**: AI Engineering Intern building the \`space-threat-eval\` synthetic scenario generator and adversarial evaluation harness for space domain intelligence.
-    - **Core Architecture**: Established an *"AI proposes, code verifies"* verification architecture testing whether AI/LLM systems can reliably detect orbital satellite maneuvers from noisy, incomplete tracking telemetry.
-    - **Highlights**: Constructed physics-grounded orbital maneuver detection benchmarks with hidden ground-truth manifests (targeting 0.0% false-high-confidence classifications), pinned \`platform-core\` submodule architecture, migrated plugin manifest to \`v0.3.2\` schema (30/30 tests passing), and implemented 40-seed astrodynamics stress probes exposing late-burn failure modes.
+10. **Arcell AI — AI Engineering Internship (San Francisco, CA | Sep 2026 – Dec 2026)**:
+    - **Role**: AI Engineering Intern building the \`space-threat-eval\` orbital maneuver-recovery evaluation harness and policy-gated LLM Request Agent for space threat intelligence (private enterprise repository).
+    - **Core Architecture**: Enforced an *"AI proposes, code verifies"* boundary on Arcell Platform Core (\`v0.3.2\` → \`v0.5.2\`) with strict schema validation, bounded 1-repair loops, pre-call human-only review gates, and zero-model-call historical replay.
+    - **Highlights**: Engineered an SGP4 maneuver-recovery pipeline and RIC Mahalanobis association scorer achieving 100% accuracy and 0.0% false-high-confidence error across 360 held-out scenarios (ECE = 0.0895) with evidence-backed blackout intervals and cryptographic audit bundles; scaled verification from 30 to 237 passing tests (0 skips) across dual-mode GitHub Actions CI with sealed SHA-256 outcome receipts.
 
 11. **Data Science Alliance Volunteer Experience (San Diego)**:
     - **Role**: Data Science Volunteer (Sep 2026 – Present) analyzing longitudinal unsheltered homelessness data across Downtown San Diego (2012–present).
